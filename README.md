@@ -1,5 +1,16 @@
 <div align="center" style="border-top: 6px solid #DFFF00; padding-top: 20px;">
 
+<table>
+  <tr>
+    <td align="center"><img src="images/kavach-slide.png" width="420"><br><sub>Title slide</sub></td>
+    <td align="center"><img src="images/gcs-console.png" width="420"><br><sub>GCS console</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/mission-planner.png" width="420"><br><sub>Mission planner</sub></td>
+    <td align="center"><img src="images/telemetry-link.png" width="420"><br><sub>Telemetry link</sub></td>
+  </tr>
+</table>
+
 `JDM SUPREME // GCS-01 | INDIA | GROUND CONTROL | REV 0.1`
 
 # JDM SUPREME GCS-01
