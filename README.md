@@ -17,22 +17,7 @@
 
 </div>
 
-**Table 1 -- Document control**
 
-| Item | Detail |
-|---|---|
-| Document title | JDM Supreme GCS-01 -- Technical Documentation (README) |
-| Document ID | JDM-GCS-TD-001 |
-| Revision | 1.1 |
-| Date | 2026-12-02 |
-| Owner | JDM Supreme, India |
-| System | JDM Supreme GCS-01, fixed-wing ALPHA-1 demonstrator |
-| Verified baseline | Integrated simulation on a Fedora workstation over signed loopback MAVLink 2 (see Section 13) |
-| Companion documents | 37-page technical documentation, presentation deck and judge preparation guide -- see Section 19 |
-
-> **Scope statement.** This document describes the verified software baseline: a Python fixed-wing simulator, a native Qt ground control station (GCS), a Three.js 3D viewer and a read-only MAVLink wire monitor, integrated over signed loopback MAVLink 2. Aircraft, handheld-tablet and RF-link imagery in project presentations represents target form factors and future direction. It is not a claim of validated field hardware, measured RF performance, or operational approval. Section 14 lists every such boundary explicitly.
-
----
 
 ## Index
 
