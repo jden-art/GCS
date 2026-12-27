@@ -1,10 +1,12 @@
 <div align="center" style="border-top: 6px solid #DFFF00; padding-top: 20px;">
 
-![KAVACH Ground Control Station](images/kavach-slide.png)
 
 `JDM SUPREME // GCS-01 | INDIA | GROUND CONTROL | REV 0.1`
 
 # JDM SUPREME GCS-01
+
+![KAVACH Ground Control Station](images/kavach-slide.png)
+
 
 ### Integrated Fixed-Wing Simulation and Ground Control Station -- Technical Documentation
 
