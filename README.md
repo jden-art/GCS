@@ -8,6 +8,13 @@
 
 `ONE VEHICLE | THREE SURFACES | SIGNED MAVLINK 2`
 
+
+> [!NOTE]
+> We have already built the prototype ahead of schedule, as our semester exams overlap with the Round 2 submission period. Once the round is live, we will provide all the necessary documentation.
+
+
+
+
 </div>
 
 **Table 1 -- Document control**
